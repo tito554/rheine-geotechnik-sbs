@@ -1,0 +1,40 @@
+# Geotechnik — Rheine
+
+> Geotechnical engineering services in Rheine, Deutschland.
+
+## Services
+- [Anker](https://rheine.geotechnik.sbs/anker/)
+- [Atterberg Grenzen](https://rheine.geotechnik.sbs/atterberg-grenzen/)
+- [Aushub](https://rheine.geotechnik.sbs/aushub/)
+- [Aushub Monitoring](https://rheine.geotechnik.sbs/aushub-monitoring/)
+- [Bodenplatten](https://rheine.geotechnik.sbs/bodenplatten/)
+- [Bodenverbesserung](https://rheine.geotechnik.sbs/bodenverbesserung/)
+- [Boschungsstabilitat](https://rheine.geotechnik.sbs/boschungsstabilitat/)
+- [Cpt Versuch](https://rheine.geotechnik.sbs/cpt-versuch/)
+- [Flexibler Belag](https://rheine.geotechnik.sbs/flexibler-belag/)
+- [Geophysik](https://rheine.geotechnik.sbs/geophysik/)
+- [Grundungen](https://rheine.geotechnik.sbs/grundungen/)
+- [Hange](https://rheine.geotechnik.sbs/hange/)
+- [In Situ Durchlassigkeit](https://rheine.geotechnik.sbs/in-situ-durchlassigkeit/)
+- [Injektionen](https://rheine.geotechnik.sbs/injektionen/)
+- [Korngrossenanalyse](https://rheine.geotechnik.sbs/korngrossenanalyse/)
+- [Labor](https://rheine.geotechnik.sbs/labor/)
+- [Labor In Situ](https://rheine.geotechnik.sbs/labor-in-situ/)
+- [Masw](https://rheine.geotechnik.sbs/masw/)
+- [Pfahle](https://rheine.geotechnik.sbs/pfahle/)
+- [Seismik](https://rheine.geotechnik.sbs/seismik/)
+- [Seismische Mikrozonierung](https://rheine.geotechnik.sbs/seismische-mikrozonierung/)
+- [Seismische Refraktion](https://rheine.geotechnik.sbs/seismische-refraktion/)
+- [Strassenbau](https://rheine.geotechnik.sbs/strassenbau/)
+- [Stutzmauern](https://rheine.geotechnik.sbs/stutzmauern/)
+- [Tiefe Aushube](https://rheine.geotechnik.sbs/tiefe-aushube/)
+- [Untersuchung](https://rheine.geotechnik.sbs/untersuchung/)
+- [Verflussigung](https://rheine.geotechnik.sbs/verflussigung/)
+- [Widerstand](https://rheine.geotechnik.sbs/widerstand/)
+
+## Contact
+- Website: https://rheine.geotechnik.sbs/
+
+## About
+This site provides geotechnical engineering services in Rheine, Deutschland.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
